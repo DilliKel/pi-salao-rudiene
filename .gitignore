@@ -1,0 +1,6 @@
+# Dados pessoais (LGPD) — nunca versionar
+*_PRIVADO*
+*PRIVADO*.csv
+fotos/
+__pycache__/
+*.pyc

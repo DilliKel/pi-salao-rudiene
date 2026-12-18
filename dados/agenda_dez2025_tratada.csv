@@ -1,0 +1,96 @@
+data,dia_semana,ordem_no_dia,cliente_id,categoria,n_servicos,situacao,marcador,observacao
+2025-12-03,quarta,1,CLI_001,unhas,1,ativo,,nome sobrescrito
+2025-12-03,quarta,2,CLI_002,cabelo,1,ativo,,
+2025-12-03,quarta,3,CLI_003,unhas,1,ativo,,
+2025-12-05,sexta,1,CLI_004,quimica_capilar,1,ativo,,
+2025-12-08,segunda,1,CLI_005,quimica_capilar,1,ativo,,
+2025-12-09,terça,1,CLI_006,cabelo,1,ativo,,nome separado por barra de outro
+2025-12-09,terça,2,CLI_007,nao_informado,0,ativo,,sem procedimento; escrita após barra na mesma linha
+2025-12-09,terça,3,CLI_008,unhas,1,ativo,,
+2025-12-10,quarta,1,CLI_009,unhas,1,ativo,,
+2025-12-10,quarta,2,NAO_IDENTIFICADO,nao_informado,0,rasura,,nome riscado
+2025-12-11,quinta,1,CLI_010,quimica_capilar,1,ativo,,
+2025-12-11,quinta,,,,0,bloqueio_lotado,,tarde riscada com X (agenda lotada)
+2025-12-12,sexta,,,,0,bloqueio_lotado,,manhã riscada com X (agenda lotada)
+2025-12-12,sexta,1,CLI_007,unhas,1,ativo,,
+2025-12-12,sexta,2,CLI_011,nao_informado,0,ativo,,sem procedimento; escrita após barra
+2025-12-13,sábado,1,CLI_012,unhas,1,ativo,circulo,
+2025-12-13,sábado,2,CLI_013,cabelo,1,ativo,,
+2025-12-15,segunda,,,,0,bloqueio_lotado,,manhã riscada (agenda lotada)
+2025-12-15,segunda,1,CLI_014,unhas,1,ativo,,
+2025-12-15,segunda,2,NAO_IDENTIFICADO,nao_informado,0,rasura,,nome riscado
+2025-12-15,segunda,,,,0,bloqueio_lotado,,noite riscada (agenda lotada)
+2025-12-16,terça,,,,0,bloqueio_lotado,,tarde riscada com X (agenda lotada)
+2025-12-17,quarta,1,CLI_001,unhas,1,ativo,,
+2025-12-17,quarta,2,NAO_IDENTIFICADO,nao_informado,0,rasura,,nome riscado
+2025-12-17,quarta,3,CLI_015,quimica_capilar,1,ativo,,cliente identificada por parentesco
+2025-12-17,quarta,4,NAO_IDENTIFICADO,nao_informado,0,rasura,,nome riscado
+2025-12-17,quarta,5,CLI_016,cabelo,1,ativo,,
+2025-12-17,quarta,6,NAO_IDENTIFICADO,cabelo,1,ativo,,nome ilegível
+2025-12-18,quinta,1,CLI_017,quimica_capilar,1,ativo,,
+2025-12-18,quinta,2,NAO_IDENTIFICADO,nao_informado,0,rasura,,nome riscado
+2025-12-18,quinta,3,CLI_018,nao_informado,0,ativo,,sem procedimento
+2025-12-18,quinta,4,CLI_006,nao_informado,0,ativo,,sem procedimento
+2025-12-18,quinta,5,CLI_019,cabelo,1,ativo,,
+2025-12-18,quinta,6,NAO_IDENTIFICADO,nao_informado,0,rasura,,nome riscado
+2025-12-18,quinta,7,CLI_020,cabelo,1,ativo,,
+2025-12-18,quinta,8,CLI_021,cabelo,1,ativo,circulo,
+2025-12-18,quinta,9,CLI_022,cabelo,1,ativo,,
+2025-12-19,sexta,1,CLI_023,unhas,1,rasura,,riscado; reaparece em 20/12
+2025-12-19,sexta,2,CLI_022,nao_informado,0,rasura,,riscado de manhã; reescrito à tarde no mesmo dia
+2025-12-19,sexta,3,CLI_010,quimica_capilar,1,rasura,,riscado com X
+2025-12-19,sexta,4,CLI_024,cabelo,1,ativo,,
+2025-12-19,sexta,5,CLI_025,cabelo,1,ativo,,nome parcialmente sobrescrito
+2025-12-19,sexta,6,CLI_022,cabelo,1,ativo,,remarcada dentro do mesmo dia
+2025-12-20,sábado,1,CLI_023,cabelo,1,ativo,,remarcada de 19/12
+2025-12-20,sábado,2,CLI_026,combinado,3,ativo,,grupo marcado com chave
+2025-12-20,sábado,3,CLI_027,combinado,3,ativo,,grupo marcado com chave; nome sobrescrito
+2025-12-20,sábado,4,CLI_028,combinado,3,ativo,,grupo marcado com chave
+2025-12-20,sábado,5,CLI_029,unhas,1,ativo,asterisco,
+2025-12-21,domingo,1,CLI_030,nao_informado,0,ativo,,escrito sobre o cabeçalho do dia (falta de espaço); dia de atribuição incerto
+2025-12-21,domingo,2,CLI_031,combinado,2,ativo,,único registro com horário explícito (14:00)
+2025-12-22,segunda,1,CLI_032,unhas,1,ativo,,
+2025-12-22,segunda,2,CLI_033,nao_informado,0,ativo,,sem procedimento; escrita após barra
+2025-12-22,segunda,3,CLI_007,unhas,1,ativo,,seta de troca de ordem com CLI_034
+2025-12-22,segunda,4,CLI_034,unhas,1,ativo,,seta de troca de ordem com CLI_007
+2025-12-22,segunda,5,CLI_035,quimica_capilar,1,ativo,,
+2025-12-22,segunda,6,CLI_036,unhas,1,ativo,,
+2025-12-23,terça,,,,0,bloqueio_lotado,,manhã riscada com X (agenda lotada)
+2025-12-23,terça,1,CLI_012,unhas,1,ativo,,
+2025-12-23,terça,2,CLI_025,cabelo,1,ativo,,
+2025-12-23,terça,3,CLI_037,unhas,1,ativo,circulo,
+2025-12-23,terça,4,CLI_038,unhas,1,ativo,,
+2025-12-23,terça,5,NAO_IDENTIFICADO,nao_informado,0,rasura,,nome riscado
+2025-12-23,terça,6,NAO_IDENTIFICADO,nao_informado,0,rasura,,nome riscado
+2025-12-23,terça,7,NAO_IDENTIFICADO,nao_informado,0,rasura,,nome riscado
+2025-12-23,terça,8,NAO_IDENTIFICADO,nao_informado,0,rasura,,nome riscado
+2025-12-23,terça,9,CLI_021,nao_informado,0,ativo,,sem procedimento; indicada por seta
+2025-12-24,quarta,1,CLI_039,unhas,1,ativo,,coluna esquerda (página dividida em duas colunas)
+2025-12-24,quarta,2,NAO_IDENTIFICADO,nao_informado,0,rasura,,coluna esquerda
+2025-12-24,quarta,3,CLI_040,unhas,1,ativo,,coluna esquerda
+2025-12-24,quarta,4,CLI_041,nao_informado,0,rasura,,coluna esquerda; nome riscado
+2025-12-24,quarta,5,NAO_IDENTIFICADO,nao_informado,0,rasura,,coluna esquerda
+2025-12-24,quarta,6,CLI_024,unhas,1,ativo,,coluna esquerda
+2025-12-24,quarta,7,CLI_042,nao_informado,0,ativo,,coluna direita; sem procedimento
+2025-12-24,quarta,8,NAO_IDENTIFICADO,nao_informado,0,rasura,,coluna direita
+2025-12-24,quarta,9,NAO_IDENTIFICADO,nao_informado,0,rasura,,coluna direita
+2025-12-24,quarta,10,NAO_IDENTIFICADO,nao_informado,0,rasura,,coluna direita
+2025-12-24,quarta,11,CLI_043,cabelo,1,ativo,,coluna direita
+2025-12-24,quarta,12,CLI_044,nao_informado,0,ativo,,coluna direita; sem procedimento
+2025-12-25,quinta,,,,0,fechado,,Natal: salão fechado
+2025-12-26,sexta,1,CLI_045,unhas,1,ativo,,
+2025-12-26,sexta,2,CLI_046,unhas,1,ativo,,escrita espremida entre linhas
+2025-12-26,sexta,3,CLI_022,quimica_capilar,1,ativo,,
+2025-12-27,sábado,1,CLI_047,unhas,1,ativo,,dois nomes sobrepostos na mesma linha
+2025-12-27,sábado,2,CLI_048,unhas,1,ativo,,dois nomes sobrepostos na mesma linha
+2025-12-27,sábado,3,CLI_012,cabelo,1,ativo,,
+2025-12-28,domingo,,,,0,bloqueio_lotado,,dia inteiro riscado (agenda lotada)
+2025-12-29,segunda,,,,0,bloqueio_lotado,,manhã riscada (agenda lotada)
+2025-12-29,segunda,1,CLI_049,combinado,2,ativo,,
+2025-12-30,terça,1,CLI_011,unhas,1,ativo,,
+2025-12-30,terça,2,CLI_050,cabelo,1,ativo,circulo,
+2025-12-30,terça,3,CLI_037,nao_informado,0,ativo,,sem procedimento
+2025-12-30,terça,4,CLI_038,nao_informado,0,ativo,,sem procedimento
+2025-12-30,terça,5,CLI_051,unhas,1,ativo,,
+2025-12-31,quarta,1,CLI_052,cabelo,1,ativo,,
+2025-12-31,quarta,2,CLI_053,cabelo,1,ativo,,
